@@ -206,13 +206,13 @@ namespace TAG.Identity.NeuroAccess
 				StringBuilder sb = new StringBuilder();
 
 				sb.Append("Account:=Waher.Service.IoTBroker.XmppServerModule.GetAccountAsync(");
-				sb.Append(Expression.ToString(AccountName));
+				sb.Append(Expression.ToExpressionString(AccountName));
 				sb.AppendLine(");");
 
 				if (!string.IsNullOrEmpty(Application.PersonalInformation.EMail))
 				{
 					sb.Append("Account.EMail:=");
-					sb.Append(Expression.ToString(Application.PersonalInformation.EMail));
+					sb.Append(Expression.ToExpressionString(Application.PersonalInformation.EMail));
 					sb.AppendLine(";");
 					sb.AppendLine("Account.EMailVerified:=NowUtc;");
 				}
@@ -220,7 +220,7 @@ namespace TAG.Identity.NeuroAccess
 				if (!string.IsNullOrEmpty(Application.PersonalInformation.Phone))
 				{
 					sb.Append("Account.PhoneNr:=");
-					sb.Append(Expression.ToString(Application.PersonalInformation.Phone));
+					sb.Append(Expression.ToExpressionString(Application.PersonalInformation.Phone));
 					sb.AppendLine(";");
 					sb.AppendLine("Account.PhoneNrVerified:=NowUtc;");
 				}
