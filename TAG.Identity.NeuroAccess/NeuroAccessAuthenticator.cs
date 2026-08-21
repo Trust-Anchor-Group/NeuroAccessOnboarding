@@ -65,6 +65,60 @@ namespace TAG.Identity.NeuroAccess
 
 		#region IIdentityAuthenticatorService
 
+
+		/// <summary>
+		/// ID of service provider.
+		/// </summary>
+		public string Id => typeof(NeuroAccessAuthenticator).Namespace;
+
+		/// <summary>
+		/// Displayable name of service provider.
+		/// </summary>
+		public string Name => "Neuro-Access Identity Authenticator";
+
+		/// <summary>
+		/// Optional URL to icon of service provider.
+		/// </summary>
+		public string IconUrl => string.Empty;
+
+		/// <summary>
+		/// Width of icon, if available.
+		/// </summary>
+		public int IconWidth => 0;
+
+		/// <summary>
+		/// Height of icon, if available.
+		/// </summary>
+		public int IconHeight => 0;
+
+		/// <summary>
+		/// Required properties for the identity authenticator service.
+		/// </summary>
+		public string[] RequiredProperties => new string[]
+		{
+			PersonalInformation.JidTag,
+			PersonalInformation.CountryTag
+		};
+
+		/// <summary>
+		/// Optional properties for the identity authenticator service.
+		/// </summary>
+		public string[] OptionalProperties => new string[]
+		{
+			PersonalInformation.EMailTag,
+			PersonalInformation.PhoneTag
+		};
+
+		/// <summary>
+		/// Required attachments for the identity authenticator service.
+		/// </summary>
+		public string[] RequiredAttachments => Array.Empty<string>();
+
+		/// <summary>
+		/// Optional attachments for the identity authenticator service.
+		/// </summary>
+		public string[] OptionalAttachments => Array.Empty<string>();
+
 		/// <summary>
 		/// Loads service configuration.
 		/// </summary>
