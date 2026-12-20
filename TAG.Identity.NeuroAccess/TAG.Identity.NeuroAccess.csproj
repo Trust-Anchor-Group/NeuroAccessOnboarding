@@ -15,13 +15,13 @@
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="Paiwise" Version="3.8.0" />
-    <PackageReference Include="Waher.Content" Version="3.6.4" />
-    <PackageReference Include="Waher.Events" Version="1.4.7" />
-    <PackageReference Include="Waher.IoTGateway" Version="3.11.0" />
-    <PackageReference Include="Waher.Mcp.Xmpp" Version="1.0.2" />
-    <PackageReference Include="Waher.Runtime.Inventory" Version="1.4.6" />
-    <PackageReference Include="Waher.Runtime.Settings" Version="1.2.2" />
+    <PackageReference Include="Paiwise" Version="3.8.1" />
+    <PackageReference Include="Waher.Content" Version="3.6.5" />
+    <PackageReference Include="Waher.Events" Version="1.4.8" />
+    <PackageReference Include="Waher.IoTGateway" Version="3.12.0" />
+    <PackageReference Include="Waher.Mcp.Xmpp" Version="1.0.3" />
+    <PackageReference Include="Waher.Runtime.Inventory" Version="1.5.1" />
+    <PackageReference Include="Waher.Runtime.Settings" Version="1.2.3" />
   </ItemGroup>
 
   <Target Name="PostBuild" AfterTargets="PostBuildEvent">
